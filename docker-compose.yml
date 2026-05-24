@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  db:
+    image: bitnami/postgresql:latest
+    container_name: postgres
+    restart: always
+    environment:
+      POSTGRESQL_USERNAME: quarkus
+      POSTGRESQL_PASSWORD: quarkus
+      POSTGRESQL_DATABASE: authdb
+    ports:
+      - "5434:5432"
